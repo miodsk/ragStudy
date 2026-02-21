@@ -1,0 +1,24 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.1.0",
+    "bs4>=0.0.2",
+    "chardet>=5.2.0",
+    "isort>=8.0.0",
+    "langchain>=1.2.10",
+    "langchain-community>=0.4.1",
+    "langchain-deepseek>=1.0.1",
+    "langchain-huggingface>=1.2.0",
+    "langchain-milvus>=0.3.3",
+    "langchain-pinecone>=0.2.13",
+    "langchain-text-splitters>=1.1.1",
+    "langsmith>=0.7.5",
+    "pymilvus>=2.6.9",
+    "python-dotenv>=1.2.1",
+    "sentence-transformers>=5.2.3",
+    "zhipuai>=2.1.5.20250825",
+]
